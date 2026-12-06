@@ -75,6 +75,11 @@
   --space-7: 32px;
   --space-8: 48px;
 
+  /* Shared Layout Standard */
+  --armada-container-max: 1140px;
+  --armada-content-max: 1092px;
+  --armada-gutter: 24px;
+
   /* Motion */
   --transition-quick: 0.18s cubic-bezier(0.16, 1, 0.3, 1);
   --transition-standard: 0.28s cubic-bezier(0.16, 1, 0.3, 1);
