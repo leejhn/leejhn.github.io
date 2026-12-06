@@ -4,6 +4,7 @@
   const FOOTER_DATA = {
     brandIcon: '⚡',
     brandText: 'Armada Workspace',
+    brandHref: 'https://leejhn.github.io/',
     year: '2026',
     links: [
       { label: 'WithAvis', href: 'https://leejhn.github.io/withAvis/' },
@@ -45,6 +46,17 @@
         gap: 8px;
         font-weight: 600;
         color: var(--color-text-muted, #64748b);
+      }
+      .armada-footer-brand-link {
+        color: inherit;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        transition: color 0.18s ease;
+      }
+      .armada-footer-brand-link:hover {
+        color: var(--color-text-primary, #0f172a);
       }
       .armada-footer-links {
         display: flex;
@@ -90,7 +102,7 @@
 
     return `
       <div class="armada-footer-brand">
-        <span>${FOOTER_DATA.brandIcon} ${FOOTER_DATA.brandText}</span>
+        <a href="${FOOTER_DATA.brandHref}" class="armada-footer-brand-link" aria-label="Armada Workspace 홈으로 이동">${FOOTER_DATA.brandIcon} ${FOOTER_DATA.brandText}</a>
         <span>${FOOTER_DATA.year}</span>
       </div>
       <ul class="armada-footer-links">${linksHtml}</ul>
